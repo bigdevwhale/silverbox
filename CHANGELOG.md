@@ -6,6 +6,13 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.4.2] - 2026-10-25
+
+### Added
+- Community links in settings: report a bug, suggest an idea or follow updates through the StillCraft bot on Telegram, and the StillCraft chat.
+
+<!-- tg skip -->
+
 ## [1.4.1]
 
 - Look at a print up close: pinch with two fingers, or double-tap a spot to go close and double-tap again to come back; once close, one finger moves round the picture. Works on the print and on the original, in the roll, the album and the shoebox. A single tap still turns the print over.

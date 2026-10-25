@@ -346,4 +346,15 @@
         <item>Дождь или снег на стекле</item>
         <item>Объятие</item>
     </string-array>
+
+    <string name="community">Сообщество</string>
+    <string name="community_hint">Приложение делается вместе с теми, кто им пользуется. Всё идёт через бота StillCraft в Telegram.</string>
+    <string name="community_bug">Сообщить о баге</string>
+    <string name="community_bug_hint">что сломалось и как повторить</string>
+    <string name="community_idea">Предложить идею</string>
+    <string name="community_idea_hint">функция, плёнка, эффект проявки</string>
+    <string name="community_follow">Подписаться на обновления</string>
+    <string name="community_follow_hint">бот напишет, когда выйдет версия</string>
+    <string name="community_chat">Чат StillCraft</string>
+    <string name="community_chat_hint">все приложения и люди</string>
 </resources>

@@ -46,6 +46,7 @@ import app.silverbox.ui.Go
 import app.silverbox.ui.LabData
 import app.silverbox.ui.Language
 import app.silverbox.ui.components.Chip
+import app.silverbox.ui.components.CommunityLinks
 import app.silverbox.ui.components.ConfirmDialog
 import app.silverbox.ui.components.InfoRow
 import app.silverbox.ui.components.SectionTitle
@@ -175,6 +176,8 @@ fun SettingsScreen(data: LabData, go: Go) {
                 InfoRow(Icons.Rounded.Download, stringResource(R.string.backup_import), stringResource(R.string.backup_import_hint), onClick = { import.launch(arrayOf("application/zip", "application/octet-stream")) })
                 status?.let { Text(it, style = UType.Muted.copy(color = U.c.teal)) }
             }
+
+            CommunityLinks()
 
             Spacer(Modifier.height(24.dp))
             Text(
